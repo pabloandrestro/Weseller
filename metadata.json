@@ -1,0 +1,8 @@
+{
+  "name": "WeSeller Portal",
+  "description": "Interactive hub for WeSeller Chile, featuring a Marketplace Profit Calculator, AI Listing Optimizer, and channels strategy grader for digital merchants and importers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
